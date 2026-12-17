@@ -1,0 +1,7 @@
+{
+  "name": "js-rpg",
+  "private": true,
+  "scripts": {"start": "node index.js", "test": "jest --runInBand"},
+  "devDependencies": {"jest": "29.7.0"},
+  "jest": {"coverageThreshold": {"global": {"lines": 70}}}
+}
