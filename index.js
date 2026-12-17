@@ -2,12 +2,14 @@ const { Warrior, Archer, Mage, Dwarf, Crossbowman, Demiurge } = require('./playe
 
 function play(players) {
   let alive = players.filter(player => !player.isDead());
+
   while (alive.length > 1) {
     for (const player of alive) {
       if (!player.isDead()) {
         player.turn(alive);
       }
     }
+
     alive = alive.filter(player => !player.isDead());
   }
 
@@ -23,6 +25,7 @@ if (require.main === module) {
     new Warrior(0, 'Лев'),
     new Archer(3, 'Ива'),
     new Mage(6, 'Туман'),
+
     new Dwarf(9, 'Дуб'),
     new Crossbowman(12, 'Лис'),
     new Demiurge(15, 'Заря')

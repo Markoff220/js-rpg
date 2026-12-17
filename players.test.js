@@ -19,10 +19,12 @@ test('Игрок бьёт рукой только вблизи', () => {
 test('Воин защищён только ниже половины здоровья', () => {
   Math.random.mockReturnValue(0.8);
   const warrior = new Warrior(1, 'Лев');
+
   warrior.takeDamage(60);
   warrior.takeDamage(10);
   warrior.takeDamage(5);
   expect([warrior.life, warrior.magic]).toEqual([50, 15]);
+
   warrior.takeDamage(20);
   expect([warrior.life, warrior.magic]).toEqual([45, 0]);
 });

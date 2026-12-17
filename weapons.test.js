@@ -4,8 +4,10 @@ test('Порог прочности лука', () => {
   const bow = new Bow();
   bow.takeDamage(140);
   expect(bow.getDamage()).toBe(10);
+
   bow.takeDamage(1);
   expect(bow.getDamage()).toBe(5);
+
   bow.takeDamage(100);
   expect(bow.durability).toBe(0);
   expect(bow.isBroken()).toBe(true);

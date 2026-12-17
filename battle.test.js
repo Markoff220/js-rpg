@@ -14,7 +14,9 @@ test('Ход: выбрать слабейшего живого врага, по�
   const dead = new Player(5, 'Ян');
   dead.life = 0;
   hero.life = 1;
+
   hero.turn([hero, dead, new Player(6, 'Дуб'), target]);
+
   expect(hero.position).toBe(4);
   expect(target.life).toBe(62.5);
   expect(hero.weapon.durability).toBe(495);

@@ -4,12 +4,14 @@ class Player {
   constructor(position, name) {
     this.position = position;
     this.name = name;
+
     this.life = 100;
     this.magic = 20;
     this.speed = 1;
     this.attack = 10;
     this.agility = 5;
     this.luck = 10;
+
     this.description = 'Игрок';
     this.weapon = new Arm();
   }
@@ -60,6 +62,7 @@ class Player {
   takeAttack(damage) {
     if (this.isAttackBlocked()) {
       console.log(`${this.name} блокирует удар.`);
+
       this.weapon.takeDamage(damage);
       this.checkWeapon();
     } else if (this.dodged()) {
@@ -141,6 +144,7 @@ class Archer extends Player {
   constructor(position, name) {
     super(position, name);
     this.description = 'Лучник';
+
     this.life = 80;
     this.magic = 35;
     this.attack = 5;
@@ -160,6 +164,7 @@ class Mage extends Player {
   constructor(position, name) {
     super(position, name);
     this.description = 'Маг';
+
     this.life = 70;
     this.magic = 100;
     this.maxMagic = this.magic;
@@ -181,6 +186,7 @@ class Dwarf extends Warrior {
   constructor(position, name) {
     super(position, name);
     this.description = 'Гном';
+
     this.life = 130;
     this.maxLife = this.life;
     this.attack = 15;
@@ -202,6 +208,7 @@ class Crossbowman extends Archer {
   constructor(position, name) {
     super(position, name);
     this.description = 'Арбалетчик';
+
     this.life = 85;
     this.attack = 8;
     this.agility = 20;
@@ -214,6 +221,7 @@ class Demiurge extends Mage {
   constructor(position, name) {
     super(position, name);
     this.description = 'Демиург';
+
     this.life = 80;
     this.magic = 120;
     this.maxMagic = this.magic;

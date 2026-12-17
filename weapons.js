@@ -88,6 +88,7 @@ module.exports = {
   Sword,
   Knife,
   Staff,
+
   LongBow,
   Axe,
   StormStaff
